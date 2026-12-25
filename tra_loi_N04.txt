@@ -1,0 +1,15 @@
+ S09-N4
+ 
+Kích thước ba thẻ
+ 
+| Bề rộng màn hình | Thẻ | Rộng | Cao |
+|---|---|---|---|
+| 390px | Thẻ 1 | 171px | 109.2px |
+| 390px | Thẻ 2 | 171px | 109.2px |
+| 390px | Thẻ 3 | 358px | 86.8px |
+| 1280px | Cả 3 thẻ | 405.3px | 86.8px |
+ 
+Vì sao hai thẻ cùng hàng cao bằng nhau?
+ 
+Vì `.stats` là hộp flex và `align-items` mặc định là `stretch`, nên thẻ ít chữ được kéo giãn cho cao bằng thẻ cao nhất trong cùng hàng. Do đó không cần đặt `height`.
+ 
